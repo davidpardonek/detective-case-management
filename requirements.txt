@@ -1,8 +1,2 @@
-streamlit==1.29.0
-pandas==2.1.4
-sqlite3
-uuid
-hashlib
-datetime
-json
-os
+streamlit==1.28.0
+pandas==2.0.0
